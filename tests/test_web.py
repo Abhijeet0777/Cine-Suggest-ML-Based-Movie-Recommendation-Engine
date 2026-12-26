@@ -32,3 +32,14 @@ class WebTests(TestCase):
                     self.assertTrue(all(g in r['genres'] and r['imdb'] for r in rows))
                     values=[r[key] or 0 for r in rows]
                     self.assertEqual(values,sorted(values,reverse=True))
+
+    def test_industry_catalogs(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(server,"DB",Path(tmp)/"db"), patch.object(server,"cache",{}):
+            c=TestClient(server.app)
+            for section in server.SECTIONS:
+                rows=[]
+                for offset in (0,48):
+                    rows+=c.get('/api/movies',params=dict(source=section,limit=48,offset=offset)).json()['movies']
+                self.assertTrue(rows)
+                self.assertTrue(all(m['kind']==section and (section!='hollywood' or m['score']>7) for m in rows))
+                self.assertEqual([m['score'] for m in rows],sorted([m['score'] for m in rows],reverse=True))

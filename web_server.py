@@ -35,7 +35,20 @@ async def protect_local(request:Request,call_next):
         return JSONResponse({"detail":"Local application: cross-origin request blocked"},403)
     return await call_next(request)
 
+FILMS=json.loads((ROOT/"data/films.json").read_text())
+SECTIONS=("bollywood","hollywood")
+
 def context(source):
+    if source in SECTIONS:
+        import pandas as pd
+        with lock:
+            if source not in cache:
+                rows=[dict(movieId=i,title=m["title"],genres="|".join(m["genres"]),tags=m["tags"])
+                      for i,m in FILMS.items() if m["kind"]==source and (source!="hollywood" or m["score"]>7)]
+                model=HybridRecommender(pd.DataFrame(rows))
+                model.section=source
+                cache[source]=(model,[],MovieLibrary(DB,"cinema-"+source),{i:i for i in model.ids})
+            return cache[source]
     if source not in ("real","demo"): raise HTTPException(400,"Unknown catalog")
     path=REAL if source=="real" else DEMO
     if not ready(path): raise HTTPException(409,"Download MovieLens to use the full catalog.")
@@ -57,7 +70,7 @@ def details(model,records,links,mid):
     if mid not in model.index: raise HTTPException(404,"Film not found")
     i=model.index[mid]; row=model.catalog.iloc[i]
     r=records.get(mid,{})
-    return {"movie_id":mid,"title":str(row.title),"genres":list(split_genres(row.genres)),
+    return {**(FILMS[mid] if hasattr(model,"section") else {}),"movie_id":mid,"title":str(row.title),"genres":list(split_genres(row.genres)),
             "rating_count":int(model.counts[i]),"mean_rating":float(model.means[i]) if model.counts[i] else None,
             "saved":r.get("saved",False),"rating":r.get("rating"),"imdb":links.get(mid)}
 
@@ -71,7 +84,7 @@ def status(source:str="real"):
     if source=="real" and not available: return {"ready":False,"real_ready":False}
     model,ratings,library,links=context(source)
     records=library.records()
-    return {"ready":True,"real_ready":available,"movies":len(model.ids),"viewers":model.user_count,
+    return {"ready":True,"real_ready":available,"best":max((FILMS[i]["score"] for i in model.ids if i in FILMS),default=0),"movies":len(model.ids),"viewers":model.user_count,
             "ratings":len(ratings),"saved":sum(r["saved"] for r in records.values()),
             "personal_ratings":sum(r["rating"] is not None for r in records.values()),"genres":model.content.genres}
 
@@ -89,6 +102,14 @@ def setup(body:Consent):
 def movies(source:str="real",q:str="",genre:str="",method:str="hybrid",order:str="rating",minimum:int=Query(0,ge=0),offset:int=Query(0,ge=0),limit:int=Query(24,ge=1,le=48)):
     model,ratings,library,links=context(source);records=library.records()
     if genre and genre not in model.content.genres: raise HTTPException(400,"Unknown genre")
+    if source in SECTIONS:
+        ids=search(model,q,genre,"rating")
+        ids.sort(key=lambda i:-FILMS[i]["score"])
+        if method=="personal" and not q and not genre:
+            liked=[i for i,r in records.items() if i in model.index and (r["rating"] or 0)>=4]
+            if liked:
+                ids=[m.movie_id for m in model.rank(liked,method="content",exclude=[i for i,r in records.items() if r["rating"]],k=100)]
+        return {"mode":"collection","total":len(ids),"movies":[details(model,records,links,i) for i in ids[offset:offset+limit]]}
     if q.strip() or genre:
         ids=[m for m in search(model,q,genre,order) if model.counts[model.index[m]]>=minimum]
         return {"mode":"search","total":len(ids),"movies":[details(model,records,links,mid) for mid in ids[offset:offset+limit]]}
@@ -102,6 +123,9 @@ def movies(source:str="real",q:str="",genre:str="",method:str="hybrid",order:str
 def highlights(source:str="real",kind:str="top"):
     model,_,library,links=context(source)
     records=library.records()
+    if source in SECTIONS:
+        ids=sorted(model.ids,key=lambda i:-FILMS[i]["score"])
+        return [details(model,records,links,i) for i in ids if kind!="thriller" or "Thriller" in FILMS[i]["genres"]][:12]
     if kind=="count":
         ids=search(model,"","","count")
     else:
@@ -145,6 +169,7 @@ def reference(): return json.loads((ROOT/"docs"/"movielens-benchmark.json").read
 @app.post("/api/benchmark")
 def evaluate(source:str="real",k:int=Query(10,ge=5,le=20)):
     model,ratings,library,links=context(source)
+    if source in SECTIONS: raise HTTPException(400,"Use the MovieLens reference experiment for evaluation.")
     try: return temporal_benchmark(model.catalog,ratings,k)
     except ValueError as exc: raise HTTPException(400,str(exc)) from exc
 
@@ -154,6 +179,21 @@ def export(source:str="real"):
     def safe(s): return "'"+str(s) if str(s).lstrip().startswith(("=","+","-","@")) else s
     for r in rows: w.writerow([safe(r["movie_id"]),safe(r["title"]),r["rating"],r["saved"]])
     return Response(buf.getvalue(),media_type="text/csv",headers={"Content-Disposition":"attachment; filename=cinesuggest-library.csv"})
+
+@app.get("/poster/{mid}")
+def poster(mid:str):
+    if mid not in FILMS: raise HTTPException(404)
+    path=WEB/"art"/(mid+".webp")
+    if not path.exists():
+        from urllib.request import urlopen
+        try:
+            with urlopen("https://images.metahub.space/poster/small/tt"+mid+"/img",timeout=12) as response:
+                data=response.read(1500000)
+            if not data.startswith((b"RIFF",bytes([255,216]))): raise ValueError()
+            path.parent.mkdir(exist_ok=True)
+            path.write_bytes(data)
+        except Exception: raise HTTPException(404)
+    return FileResponse(path)
 
 if __name__=="__main__":
     import uvicorn

@@ -1,0 +1,1417 @@
+{
+ "0068646": {
+  "title": "The Godfather (1972)",
+  "genres": [
+   "Crime",
+   "Drama"
+  ],
+  "score": 9.2,
+  "kind": "hollywood",
+  "slug": "the-godfather",
+  "providers": [
+   "Netflix",
+   "JioHotstar",
+   "Amazon Prime Video"
+  ],
+  "tags": "Francis Ford Coppola Marlon Brando Al Pacino James Caan"
+ },
+ "0070047": {
+  "title": "The Exorcist (1973)",
+  "genres": [
+   "Horror"
+  ],
+  "score": 8.1,
+  "kind": "hollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "William Friedkin Ellen Burstyn Max von Sydow Linda Blair"
+ },
+ "0076759": {
+  "title": "Star Wars: Episode IV - A New Hope (1977)",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Fantasy"
+  ],
+  "score": 8.6,
+  "kind": "hollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "George Lucas Mark Hamill Harrison Ford Carrie Fisher"
+ },
+ "0078748": {
+  "title": "Alien (1979)",
+  "genres": [
+   "Sci-Fi"
+  ],
+  "score": 8.4,
+  "kind": "hollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "Ridley Scott Sigourney Weaver Tom Skerritt John Hurt"
+ },
+ "0081505": {
+  "title": "The Shining (1980)",
+  "genres": [
+   "Drama",
+   "Horror"
+  ],
+  "score": 8.4,
+  "kind": "hollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "Stanley Kubrick Jack Nicholson Shelley Duvall Danny Lloyd"
+ },
+ "0084787": {
+  "title": "The Thing (1982)",
+  "genres": [
+   "Horror",
+   "Mystery",
+   "Sci-Fi"
+  ],
+  "score": 8.2,
+  "kind": "hollywood",
+  "slug": "the-thing",
+  "providers": [
+   "MUBI"
+  ],
+  "tags": "John Carpenter Kurt Russell Wilford Brimley Keith David"
+ },
+ "0102926": {
+  "title": "The Silence of the Lambs (1991)",
+  "genres": [
+   "Crime",
+   "Drama",
+   "Horror"
+  ],
+  "score": 8.6,
+  "kind": "hollywood",
+  "slug": "the-silence-of-the-lambs",
+  "providers": [],
+  "tags": "Jonathan Demme Jodie Foster Anthony Hopkins Scott Glenn"
+ },
+ "0108052": {
+  "title": "Schindler's List (1994)",
+  "genres": [
+   "Biography",
+   "Drama",
+   "History"
+  ],
+  "score": 9.0,
+  "kind": "hollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "Steven Spielberg Liam Neeson Ralph Fiennes Ben Kingsley"
+ },
+ "0109830": {
+  "title": "Forrest Gump (1994)",
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "score": 8.8,
+  "kind": "hollywood",
+  "slug": "forrest-gump",
+  "providers": [
+   "JioHotstar",
+   "Amazon Prime Video"
+  ],
+  "tags": "Robert Zemeckis Tom Hanks Robin Wright Gary Sinise"
+ },
+ "0110357": {
+  "title": "The Lion King (1994)",
+  "genres": [
+   "Animation",
+   "Adventure",
+   "Drama"
+  ],
+  "score": 8.5,
+  "kind": "hollywood",
+  "slug": "the-lion-king",
+  "providers": [
+   "JioHotstar"
+  ],
+  "tags": "Roger Allers Rob Minkoff Matthew Broderick Jeremy Irons James Earl Jones"
+ },
+ "0110912": {
+  "title": "Pulp Fiction (1994)",
+  "genres": [
+   "Crime",
+   "Drama"
+  ],
+  "score": 8.8,
+  "kind": "hollywood",
+  "slug": "pulp-fiction",
+  "providers": [
+   "JioHotstar",
+   "Amazon Prime Video"
+  ],
+  "tags": "Quentin Tarantino John Travolta Uma Thurman Samuel L. Jackson"
+ },
+ "0111161": {
+  "title": "The Shawshank Redemption (1994)",
+  "genres": [
+   "Drama"
+  ],
+  "score": 9.3,
+  "kind": "hollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "Frank Darabont Tim Robbins Morgan Freeman Bob Gunton"
+ },
+ "0112870": {
+  "title": "Dilwale Dulhania Le Jayenge (1995)",
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "score": 8.0,
+  "kind": "bollywood",
+  "slug": "dilwale-dulhania-le-jayenge",
+  "providers": [
+   "Netflix"
+  ],
+  "tags": "Aditya Chopra Shah Rukh Khan Kajol Amrish Puri"
+ },
+ "0114369": {
+  "title": "Seven (1995)",
+  "genres": [
+   "Crime",
+   "Drama",
+   "Mystery"
+  ],
+  "score": 8.6,
+  "kind": "hollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "David Fincher Morgan Freeman Brad Pitt Kevin Spacey"
+ },
+ "0114709": {
+  "title": "Toy Story (1995)",
+  "genres": [
+   "Animation",
+   "Adventure",
+   "Comedy"
+  ],
+  "score": 8.3,
+  "kind": "hollywood",
+  "slug": "toy-story",
+  "providers": [
+   "JioHotstar"
+  ],
+  "tags": "John Lasseter Tom Hanks Tim Allen Don Rickles"
+ },
+ "0114814": {
+  "title": "The Usual Suspects (1995)",
+  "genres": [
+   "Crime",
+   "Drama",
+   "Mystery"
+  ],
+  "score": 8.5,
+  "kind": "hollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "Bryan Singer Kevin Spacey Gabriel Byrne Chazz Palminteri"
+ },
+ "0120338": {
+  "title": "Titanic (1997)",
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "score": 8.0,
+  "kind": "hollywood",
+  "slug": "titanic",
+  "providers": [
+   "JioHotstar"
+  ],
+  "tags": "James Cameron Leonardo DiCaprio Kate Winslet Billy Zane"
+ },
+ "0120586": {
+  "title": "American History X (1998)",
+  "genres": [
+   "Crime",
+   "Drama"
+  ],
+  "score": 8.5,
+  "kind": "hollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "Tony Kaye Edward Norton Edward Furlong Beverly D&apos;Angelo"
+ },
+ "0120737": {
+  "title": "The Lord of the Rings: The Fellowship of the Ring (2001)",
+  "genres": [
+   "Adventure",
+   "Drama",
+   "Fantasy"
+  ],
+  "score": 8.9,
+  "kind": "hollywood",
+  "slug": "the-lord-of-the-rings-the-fellowship-of-the-ring",
+  "providers": [
+   "Netflix",
+   "JioHotstar",
+   "Amazon Prime Video"
+  ],
+  "tags": "Peter Jackson Elijah Wood Ian McKellen Orlando Bloom"
+ },
+ "0120815": {
+  "title": "Saving Private Ryan (1998)",
+  "genres": [
+   "Drama",
+   "War"
+  ],
+  "score": 8.6,
+  "kind": "hollywood",
+  "slug": "saving-private-ryan",
+  "providers": [
+   "JioHotstar"
+  ],
+  "tags": "Steven Spielberg Tom Hanks Matt Damon Tom Sizemore"
+ },
+ "0133093": {
+  "title": "The Matrix (1999)",
+  "genres": [
+   "Action",
+   "Sci-Fi"
+  ],
+  "score": 8.7,
+  "kind": "hollywood",
+  "slug": "the-matrix",
+  "providers": [
+   "JioHotstar",
+   "Amazon Prime Video"
+  ],
+  "tags": "Lana Wachowski Lilly Wachowski Keanu Reeves Laurence Fishburne Carrie-Anne Moss"
+ },
+ "0137523": {
+  "title": "Fight Club (1999)",
+  "genres": [
+   "Crime",
+   "Drama",
+   "Thriller"
+  ],
+  "score": 8.8,
+  "kind": "hollywood",
+  "slug": "fight-club",
+  "providers": [
+   "Netflix"
+  ],
+  "tags": "David Fincher Brad Pitt Edward Norton Meat Loaf"
+ },
+ "0169102": {
+  "title": "Lagaan: Once Upon a Time in India (2001)",
+  "genres": [
+   "Drama",
+   "Musical",
+   "Sport"
+  ],
+  "score": 8.1,
+  "kind": "bollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "Ashutosh Gowariker Aamir Khan Raghubir Yadav Gracy Singh"
+ },
+ "0172495": {
+  "title": "Gladiator (2000)",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Drama"
+  ],
+  "score": 8.5,
+  "kind": "hollywood",
+  "slug": "gladiator",
+  "providers": [
+   "Amazon Prime Video"
+  ],
+  "tags": "Ridley Scott Russell Crowe Joaquin Phoenix Connie Nielsen"
+ },
+ "0209144": {
+  "title": "Memento (2000)",
+  "genres": [
+   "Mystery",
+   "Thriller"
+  ],
+  "score": 8.4,
+  "kind": "hollywood",
+  "slug": "memento",
+  "providers": [
+   "Lionsgate Play"
+  ],
+  "tags": "Christopher Nolan Guy Pearce Carrie-Anne Moss Joe Pantoliano"
+ },
+ "0241527": {
+  "title": "Harry Potter and the Sorcerer's Stone (2001)",
+  "genres": [
+   "Adventure",
+   "Family",
+   "Fantasy"
+  ],
+  "score": 7.7,
+  "kind": "hollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "Chris Columbus Daniel Radcliffe Rupert Grint Emma Watson"
+ },
+ "0242519": {
+  "title": "Hera Pheri (2000)",
+  "genres": [
+   "Action",
+   "Comedy",
+   "Crime"
+  ],
+  "score": 8.2,
+  "kind": "bollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "Priyadarshan Akshay Kumar Suniel Shetty Paresh Rawal"
+ },
+ "0248126": {
+  "title": "Kabhi Khushi Kabhie Gham... (2001)",
+  "genres": [
+   "Drama",
+   "Musical",
+   "Romance"
+  ],
+  "score": 7.5,
+  "kind": "bollywood",
+  "slug": "kabhi-khushi-kabhie-gham",
+  "providers": [
+   "Netflix",
+   "Amazon Prime Video"
+  ],
+  "tags": "Karan Johar Shah Rukh Khan Kajol Amitabh Bachchan"
+ },
+ "0264464": {
+  "title": "Catch Me If You Can (2002)",
+  "genres": [
+   "Biography",
+   "Crime",
+   "Drama"
+  ],
+  "score": 8.1,
+  "kind": "hollywood",
+  "slug": "catch-me-if-you-can",
+  "providers": [
+   "JioHotstar",
+   "Amazon Prime Video"
+  ],
+  "tags": "Steven Spielberg Leonardo DiCaprio Tom Hanks Christopher Walken"
+ },
+ "0292490": {
+  "title": "Dil Chahta Hai (2001)",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "score": 8.1,
+  "kind": "bollywood",
+  "slug": "dil-chahta-hai",
+  "providers": [
+   "Netflix"
+  ],
+  "tags": "Farhan Akhtar Aamir Khan Saif Ali Khan Akshaye Khanna"
+ },
+ "0295297": {
+  "title": "Harry Potter and the Chamber of Secrets (2002)",
+  "genres": [
+   "Adventure",
+   "Family",
+   "Fantasy"
+  ],
+  "score": 7.5,
+  "kind": "hollywood",
+  "slug": "harry-potter-and-the-chamber-of-secrets",
+  "providers": [
+   "JioHotstar"
+  ],
+  "tags": "Chris Columbus Daniel Radcliffe Rupert Grint Emma Watson"
+ },
+ "0338013": {
+  "title": "Eternal Sunshine of the Spotless Mind (2004)",
+  "genres": [
+   "Drama",
+   "Romance",
+   "Sci-Fi"
+  ],
+  "score": 8.3,
+  "kind": "hollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "Michel Gondry Jim Carrey Kate Winslet Tom Wilkinson"
+ },
+ "0347304": {
+  "title": "Kal Ho Naa Ho (2003)",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Musical"
+  ],
+  "score": 7.9,
+  "kind": "bollywood",
+  "slug": "kal-ho-naa-ho",
+  "providers": [
+   "Netflix",
+   "Amazon Prime Video"
+  ],
+  "tags": "Nikkhil Advani Preity G Zinta Shah Rukh Khan Saif Ali Khan"
+ },
+ "0361748": {
+  "title": "Inglourious Basterds (2009)",
+  "genres": [
+   "Drama",
+   "War"
+  ],
+  "score": 8.4,
+  "kind": "hollywood",
+  "slug": "inglourious-basterds",
+  "providers": [
+   "JioHotstar",
+   "Amazon Prime Video"
+  ],
+  "tags": "Quentin Tarantino Brad Pitt Diane Kruger Eli Roth"
+ },
+ "0364621": {
+  "title": "Qayamat: City Under Threat (2003)",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Thriller"
+  ],
+  "score": 4.8,
+  "kind": "bollywood",
+  "slug": "qayamat-city-under-threat",
+  "providers": [
+   "Amazon Prime Video"
+  ],
+  "tags": "Harry Baweja Ajay Devgn Suniel Shetty Sanjay Kapoor"
+ },
+ "0367110": {
+  "title": "Swades (2004)",
+  "genres": [
+   "Drama",
+   "Musical"
+  ],
+  "score": 8.2,
+  "kind": "bollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "Ashutosh Gowariker Shah Rukh Khan Gayatri Joshi Kishori Ballal"
+ },
+ "0373856": {
+  "title": "Gangaajal (2003)",
+  "genres": [
+   "Action",
+   "Crime",
+   "Drama"
+  ],
+  "score": 7.8,
+  "kind": "bollywood",
+  "slug": "gangaajal",
+  "providers": [],
+  "tags": "Prakash Jha Ajay Devgn Gracy Singh Mohan Joshi"
+ },
+ "0400234": {
+  "title": "Black Friday (2007)",
+  "genres": [
+   "Action",
+   "Crime",
+   "Drama"
+  ],
+  "score": 8.4,
+  "kind": "bollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "Anurag Kashyap Kay Kay Menon Pawan Malhotra Aditya Srivastav"
+ },
+ "0405508": {
+  "title": "Rang De Basanti (2006)",
+  "genres": [
+   "Comedy",
+   "Crime",
+   "Drama"
+  ],
+  "score": 8.1,
+  "kind": "bollywood",
+  "slug": "rang-de-basanti",
+  "providers": [
+   "JioHotstar",
+   "Amazon Prime Video"
+  ],
+  "tags": "Rakeysh Omprakash Mehra Aamir Khan Soha Ali Khan Siddharth"
+ },
+ "0407887": {
+  "title": "The Departed (2006)",
+  "genres": [
+   "Crime",
+   "Drama",
+   "Thriller"
+  ],
+  "score": 8.5,
+  "kind": "hollywood",
+  "slug": "the-departed",
+  "providers": [
+   "Amazon Prime Video"
+  ],
+  "tags": "Martin Scorsese Leonardo DiCaprio Matt Damon Jack Nicholson"
+ },
+ "0420332": {
+  "title": "Veer Zaara (2004)",
+  "genres": [
+   "Drama",
+   "Family",
+   "Musical"
+  ],
+  "score": 7.8,
+  "kind": "bollywood",
+  "slug": "veer-zaara",
+  "providers": [
+   "Netflix"
+  ],
+  "tags": "Yash Chopra Shah Rukh Khan Preity G Zinta Rani Mukerji"
+ },
+ "0449994": {
+  "title": "Jodhaa Akbar (2008)",
+  "genres": [
+   "Action",
+   "Drama",
+   "History"
+  ],
+  "score": 7.5,
+  "kind": "bollywood",
+  "slug": "jodhaa-akbar",
+  "providers": [
+   "Amazon Prime Video"
+  ],
+  "tags": "Ashutosh Gowariker Hrithik Roshan Aishwarya Rai Bachchan Sonu Sood"
+ },
+ "0451833": {
+  "title": "No Entry (2005)",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Musical"
+  ],
+  "score": 6.6,
+  "kind": "bollywood",
+  "slug": "no-entry",
+  "providers": [
+   "JioHotstar",
+   "Amazon Prime Video",
+   "Amazon MX Player"
+  ],
+  "tags": "Anees Bazmee Anil Kapoor Salman Khan Fardeen Khan"
+ },
+ "0456144": {
+  "title": "Lage Raho Munna Bhai (2006)",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "score": 8.0,
+  "kind": "bollywood",
+  "slug": "lage-raho-munna-bhai",
+  "providers": [
+   "JioHotstar"
+  ],
+  "tags": "Rajkumar Hirani Sanjay Dutt Arshad Warsi Vidya Balan"
+ },
+ "0464160": {
+  "title": "Chup Chup Ke (2006)",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "score": 7.0,
+  "kind": "bollywood",
+  "slug": "chup-chup-ke",
+  "providers": [
+   "JioHotstar",
+   "Amazon Prime Video"
+  ],
+  "tags": "Priyadarshan Kookie Gulati Shahid Kapoor Kareena Kapoor Om Puri"
+ },
+ "0468569": {
+  "title": "The Dark Knight (2008)",
+  "genres": [
+   "Crime",
+   "Thriller"
+  ],
+  "score": 9.1,
+  "kind": "hollywood",
+  "slug": "the-dark-knight",
+  "providers": [
+   "JioHotstar",
+   "Amazon Prime Video"
+  ],
+  "tags": "Christopher Nolan Christian Bale Heath Ledger Aaron Eckhart"
+ },
+ "0482571": {
+  "title": "The Prestige (2006)",
+  "genres": [
+   "Drama",
+   "Mystery",
+   "Sci-Fi"
+  ],
+  "score": 8.5,
+  "kind": "hollywood",
+  "slug": "the-prestige",
+  "providers": [
+   "Netflix"
+  ],
+  "tags": "Christopher Nolan Christian Bale Hugh Jackman Scarlett Johansson"
+ },
+ "0499375": {
+  "title": "Guru (2007)",
+  "genres": [
+   "Drama"
+  ],
+  "score": 7.7,
+  "kind": "bollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "Sehgal Raj Mani Ratnam Mithun Chakraborty Abhishek Bachchan Aishwarya Rai Bachchan"
+ },
+ "0816692": {
+  "title": "Interstellar (2014)",
+  "genres": [
+   "Adventure",
+   "Sci-Fi"
+  ],
+  "score": 8.7,
+  "kind": "hollywood",
+  "slug": "interstellar",
+  "providers": [
+   "Netflix",
+   "JioHotstar",
+   "Amazon Prime Video"
+  ],
+  "tags": "Christopher Nolan Matthew McConaughey Anne Hathaway Jessica Chastain"
+ },
+ "0986264": {
+  "title": "Taare Zameen Par (2007)",
+  "genres": [
+   "Drama",
+   "Family"
+  ],
+  "score": 8.3,
+  "kind": "bollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "Aamir Khan Darsheel Safary Aamir Khan Tisca Chopra"
+ },
+ "0993846": {
+  "title": "The Wolf of Wall Street (2013)",
+  "genres": [
+   "Biography",
+   "Comedy",
+   "Crime"
+  ],
+  "score": 8.2,
+  "kind": "hollywood",
+  "slug": "the-wolf-of-wall-street",
+  "providers": [
+   "JioHotstar"
+  ],
+  "tags": "Martin Scorsese Leonardo DiCaprio Jonah Hill Margot Robbie"
+ },
+ "10295212": {
+  "title": "Shershaah (2021)",
+  "genres": [
+   "Action",
+   "Biography",
+   "Drama"
+  ],
+  "score": 8.3,
+  "kind": "bollywood",
+  "slug": "shershaah",
+  "providers": [
+   "Amazon Prime Video"
+  ],
+  "tags": "Vishnuvardhan Sidharth Malhotra Kiara Advani Shiv Panditt"
+ },
+ "10811166": {
+  "title": "The Kashmir Files (2022)",
+  "genres": [
+   "Drama"
+  ],
+  "score": 8.6,
+  "kind": "bollywood",
+  "slug": "the-kashmir-files",
+  "providers": [],
+  "tags": "Vivek Agnihotri Mithun Chakraborty Anupam Kher Darshan Kumaar"
+ },
+ "1130884": {
+  "title": "Shutter Island (2010)",
+  "genres": [
+   "Mystery",
+   "Thriller"
+  ],
+  "score": 8.2,
+  "kind": "hollywood",
+  "slug": "shutter-island",
+  "providers": [
+   "JioHotstar",
+   "Amazon Prime Video"
+  ],
+  "tags": "Martin Scorsese Leonardo DiCaprio Emily Mortimer Mark Ruffalo"
+ },
+ "1160419": {
+  "title": "Dune (2021)",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Drama"
+  ],
+  "score": 8.0,
+  "kind": "hollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "Denis Villeneuve Timothée Chalamet Rebecca Ferguson Zendaya"
+ },
+ "1187043": {
+  "title": "3 Idiots (2009)",
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "score": 8.4,
+  "kind": "bollywood",
+  "slug": "3-idiots",
+  "providers": [
+   "JioHotstar"
+  ],
+  "tags": "Rajkumar Hirani Aamir Khan Madhavan Mona Singh"
+ },
+ "1230165": {
+  "title": "Rock On!! (2008)",
+  "genres": [
+   "Drama",
+   "Musical"
+  ],
+  "score": 7.7,
+  "kind": "bollywood",
+  "slug": "rock-on",
+  "providers": [
+   "Netflix"
+  ],
+  "tags": "Abhishek Kapoor Arjun Rampal Farhan Akhtar Luke Kenny"
+ },
+ "12844910": {
+  "title": "Pathaan (2023)",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Thriller"
+  ],
+  "score": 5.8,
+  "kind": "bollywood",
+  "slug": "pathaan",
+  "providers": [
+   "Amazon Prime Video"
+  ],
+  "tags": "Siddharth Anand Shah Rukh Khan Deepika Padukone John Abraham"
+ },
+ "1285016": {
+  "title": "The Social Network (2010)",
+  "genres": [
+   "Biography",
+   "Drama"
+  ],
+  "score": 7.8,
+  "kind": "hollywood",
+  "slug": "the-social-network",
+  "providers": [
+   "Sony Liv"
+  ],
+  "tags": "David Fincher Jesse Eisenberg Andrew Garfield Justin Timberlake"
+ },
+ "13751694": {
+  "title": "Animal (2023)",
+  "genres": [
+   "Action",
+   "Crime",
+   "Drama"
+  ],
+  "score": 6.2,
+  "kind": "bollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "Sandeep Reddy Vanga Ranbir Kapoor Anil Kapoor Bobby Deol"
+ },
+ "1375666": {
+  "title": "Inception (2010)",
+  "genres": [
+   "Adventure",
+   "Sci-Fi",
+   "Thriller"
+  ],
+  "score": 8.8,
+  "kind": "hollywood",
+  "slug": "inception",
+  "providers": [
+   "Netflix",
+   "JioHotstar",
+   "Amazon Prime Video"
+  ],
+  "tags": "Christopher Nolan Leonardo DiCaprio Joseph Gordon-Levitt Elliot Page"
+ },
+ "13818368": {
+  "title": "Fighter (2024)",
+  "genres": [
+   "Action",
+   "Drama"
+  ],
+  "score": 6.1,
+  "kind": "bollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "Siddharth Anand Hrithik Roshan Deepika Padukone Anil Kapoor"
+ },
+ "1454468": {
+  "title": "Gravity (2013)",
+  "genres": [
+   "Drama",
+   "Sci-Fi",
+   "Thriller"
+  ],
+  "score": 7.7,
+  "kind": "hollywood",
+  "slug": "gravity",
+  "providers": [
+   "Netflix",
+   "Amazon Prime Video"
+  ],
+  "tags": "Alfonso Cuarón Sandra Bullock George Clooney Ed Harris"
+ },
+ "1457767": {
+  "title": "The Conjuring (2013)",
+  "genres": [
+   "Horror",
+   "Mystery",
+   "Thriller"
+  ],
+  "score": 7.5,
+  "kind": "hollywood",
+  "slug": "the-conjuring",
+  "providers": [
+   "Netflix",
+   "JioHotstar",
+   "Amazon Prime Video"
+  ],
+  "tags": "James Wan Patrick Wilson Vera Farmiga Ron Livingston"
+ },
+ "15239678": {
+  "title": "Dune: Part Two (2024)",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Drama"
+  ],
+  "score": 8.4,
+  "kind": "hollywood",
+  "slug": "dune-part-two",
+  "providers": [
+   "Netflix"
+  ],
+  "tags": "Denis Villeneuve Timothée Chalamet Zendaya Rebecca Ferguson"
+ },
+ "15354916": {
+  "title": "Jawan (2023)",
+  "genres": [
+   "Action",
+   "Crime",
+   "Drama"
+  ],
+  "score": 6.9,
+  "kind": "bollywood",
+  "slug": "jawan",
+  "providers": [
+   "Netflix"
+  ],
+  "tags": "Atlee Shah Rukh Khan Nayanthara Vijay Sethupathi"
+ },
+ "15398776": {
+  "title": "Oppenheimer (2023)",
+  "genres": [
+   "Biography",
+   "Drama",
+   "History"
+  ],
+  "score": 8.2,
+  "kind": "hollywood",
+  "slug": "oppenheimer",
+  "providers": [
+   "JioHotstar"
+  ],
+  "tags": "Christopher Nolan Cillian Murphy Emily Blunt Matt Damon"
+ },
+ "1562872": {
+  "title": "Zindagi Na Milegi Dobara (2011)",
+  "genres": [
+   "Adventure",
+   "Comedy",
+   "Drama"
+  ],
+  "score": 8.2,
+  "kind": "bollywood",
+  "slug": "zindagi-na-milegi-dobara",
+  "providers": [
+   "Netflix"
+  ],
+  "tags": "Zoya Akhtar Hrithik Roshan Farhan Akhtar Abhay Deol"
+ },
+ "1596363": {
+  "title": "The Big Short (2015)",
+  "genres": [
+   "Biography",
+   "Comedy",
+   "Drama"
+  ],
+  "score": 7.8,
+  "kind": "hollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "Adam McKay Christian Bale Steve Carell Ryan Gosling"
+ },
+ "1821480": {
+  "title": "Kahaani (2012)",
+  "genres": [
+   "Mystery",
+   "Thriller"
+  ],
+  "score": 8.1,
+  "kind": "bollywood",
+  "slug": "kahaani",
+  "providers": [
+   "Amazon Prime Video"
+  ],
+  "tags": "Sujoy Ghosh Vidya Balan Parambrata Chattopadhyay Indraneil Sengupta"
+ },
+ "1853728": {
+  "title": "Django Unchained (2012)",
+  "genres": [
+   "Drama",
+   "Western"
+  ],
+  "score": 8.5,
+  "kind": "hollywood",
+  "slug": "django-unchained",
+  "providers": [
+   "JioHotstar",
+   "Amazon Prime Video",
+   "Sony Liv"
+  ],
+  "tags": "Quentin Tarantino Jamie Foxx Christoph Waltz Leonardo DiCaprio"
+ },
+ "1926313": {
+  "title": "Pyaar Ka Punchnama (2011)",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "score": 7.6,
+  "kind": "bollywood",
+  "slug": "pyaar-ka-punchnama",
+  "providers": [
+   "Netflix"
+  ],
+  "tags": "Luv Ranjan Kartik Aaryan Raayo S. Bakhirta Divyendu Sharma"
+ },
+ "1954470": {
+  "title": "Gangs of Wasseypur (2012)",
+  "genres": [
+   "Action",
+   "Comedy",
+   "Crime"
+  ],
+  "score": 8.2,
+  "kind": "bollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "Anurag Kashyap Manoj Bajpayee Nawazuddin Siddiqui Tigmanshu Dhulia"
+ },
+ "2082197": {
+  "title": "Barfi! (2012)",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "score": 8.1,
+  "kind": "bollywood",
+  "slug": "barfi",
+  "providers": [
+   "JioHotstar",
+   "Amazon Prime Video"
+  ],
+  "tags": "Anurag Basu Ranbir Kapoor Priyanka Chopra Jonas Ileana D&apos;Cruz"
+ },
+ "2096673": {
+  "title": "Inside Out (2015)",
+  "genres": [
+   "Animation",
+   "Adventure",
+   "Comedy"
+  ],
+  "score": 8.1,
+  "kind": "hollywood",
+  "slug": "inside-out",
+  "providers": [
+   "JioHotstar"
+  ],
+  "tags": "Ronnie Del Carmen Pete Docter Amy Poehler Bill Hader Lewis Black"
+ },
+ "21626284": {
+  "title": "Laapataa Ladies (2024)",
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "score": 8.3,
+  "kind": "bollywood",
+  "slug": "lost-ladies",
+  "providers": [
+   "Netflix"
+  ],
+  "tags": "Kiran Rao Nitanshi Goel Pratibha Ranta Sparsh Shrivastava"
+ },
+ "2338151": {
+  "title": "PK (2014)",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Musical"
+  ],
+  "score": 8.1,
+  "kind": "bollywood",
+  "slug": "pk",
+  "providers": [
+   "Netflix"
+  ],
+  "tags": "Rajkumar Hirani Aamir Khan Anushka Sharma Sanjay Dutt"
+ },
+ "2377938": {
+  "title": "Special 26 (2013)",
+  "genres": [
+   "Crime",
+   "Drama",
+   "History"
+  ],
+  "score": 8.0,
+  "kind": "bollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "Neeraj Pandey Akshay Kumar Anupam Kher Manoj Bajpayee"
+ },
+ "23849204": {
+  "title": "12th Fail (2023)",
+  "genres": [
+   "Biography",
+   "Drama"
+  ],
+  "score": 8.7,
+  "kind": "bollywood",
+  "slug": "12th-fail",
+  "providers": [
+   "JioHotstar"
+  ],
+  "tags": "Vidhu Vinod Chopra Vikrant Massey Harish Khanna Geeta Agrawal Sharma"
+ },
+ "2582802": {
+  "title": "Whiplash (2014)",
+  "genres": [
+   "Drama",
+   "Music"
+  ],
+  "score": 8.5,
+  "kind": "hollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "Damien Chazelle Miles Teller J.K. Simmons Melissa Benoist"
+ },
+ "27510174": {
+  "title": "Stree 2 (2024)",
+  "genres": [
+   "Comedy",
+   "Horror"
+  ],
+  "score": 6.9,
+  "kind": "bollywood",
+  "slug": "stree-2",
+  "providers": [
+   "Amazon Prime Video"
+  ],
+  "tags": "Amar Kaushik Rajkummar Rao Shraddha Kapoor Pankaj Tripathi"
+ },
+ "3322420": {
+  "title": "Queen (2014)",
+  "genres": [
+   "Adventure",
+   "Comedy",
+   "Drama"
+  ],
+  "score": 8.1,
+  "kind": "bollywood",
+  "slug": "queen",
+  "providers": [
+   "Amazon Prime Video"
+  ],
+  "tags": "Vikas Bahl Kangana Ranaut Rajkummar Rao Lisa Haydon"
+ },
+ "3498820": {
+  "title": "Captain America: Civil War (2016)",
+  "genres": [
+   "Action",
+   "Sci-Fi"
+  ],
+  "score": 7.8,
+  "kind": "hollywood",
+  "slug": "captain-america-civil-war",
+  "providers": [
+   "JioHotstar"
+  ],
+  "tags": "Anthony Russo Joe Russo Chris Evans Robert Downey Jr. Scarlett Johansson"
+ },
+ "3678782": {
+  "title": "Badlapur (2015)",
+  "genres": [
+   "Action",
+   "Crime",
+   "Drama"
+  ],
+  "score": 7.4,
+  "kind": "bollywood",
+  "slug": "badlapur",
+  "providers": [],
+  "tags": "Sriram Raghavan Varun Dhawan Nawazuddin Siddiqui Yami Gautam"
+ },
+ "3863552": {
+  "title": "Bajrangi Bhaijaan (2015)",
+  "genres": [
+   "Adventure",
+   "Comedy",
+   "Drama"
+  ],
+  "score": 8.1,
+  "kind": "bollywood",
+  "slug": "bajrangi-bhaijaan",
+  "providers": [
+   "Netflix"
+  ],
+  "tags": "Kabir Khan Salman Khan Harshaali Malhotra Nawazuddin Siddiqui"
+ },
+ "4154796": {
+  "title": "Avengers: Endgame (2019)",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Sci-Fi"
+  ],
+  "score": 8.4,
+  "kind": "hollywood",
+  "slug": "avengers-endgame",
+  "providers": [
+   "JioHotstar"
+  ],
+  "tags": "Anthony Russo Joe Russo Robert Downey Jr. Chris Evans Mark Ruffalo"
+ },
+ "4430212": {
+  "title": "Drishyam (2015)",
+  "genres": [
+   "Crime",
+   "Drama",
+   "Mystery"
+  ],
+  "score": 8.2,
+  "kind": "bollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "Nishikant Kamat Ajay Devgn Shriya Saran Tabu"
+ },
+ "5052448": {
+  "title": "Get Out (2017)",
+  "genres": [
+   "Horror",
+   "Mystery",
+   "Thriller"
+  ],
+  "score": 7.8,
+  "kind": "hollywood",
+  "slug": "get-out",
+  "providers": [
+   "JioHotstar",
+   "Amazon Prime Video",
+   "MUBI"
+  ],
+  "tags": "Jordan Peele Daniel Kaluuya Allison Williams Bradley Whitford"
+ },
+ "5074352": {
+  "title": "Dangal (2016)",
+  "genres": [
+   "Action",
+   "Biography",
+   "Drama"
+  ],
+  "score": 8.3,
+  "kind": "bollywood",
+  "slug": "dangal",
+  "providers": [
+   "Netflix",
+   "JioHotstar"
+  ],
+  "tags": "Nitesh Tiwari Aamir Khan Sakshi Tanwar Fatima Sana Shaikh"
+ },
+ "6108090": {
+  "title": "Secret Superstar (2017)",
+  "genres": [
+   "Drama",
+   "Music"
+  ],
+  "score": 7.7,
+  "kind": "bollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "Advait Chandan Zaira Wasim Meher Vij Raj Arjun"
+ },
+ "6644200": {
+  "title": "A Quiet Place (2018)",
+  "genres": [
+   "Drama",
+   "Horror",
+   "Sci-Fi"
+  ],
+  "score": 7.5,
+  "kind": "hollywood",
+  "slug": "a-quiet-place",
+  "providers": [
+   "Netflix",
+   "JioHotstar",
+   "Amazon Prime Video"
+  ],
+  "tags": "John Krasinski Emily Blunt John Krasinski Millicent Simmonds"
+ },
+ "6967980": {
+  "title": "Seeking True Love (2017)",
+  "genres": [
+   "Comedy",
+   "Romance"
+  ],
+  "score": 7.5,
+  "kind": "bollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "Ashwiny Iyer Tiwari Ayushmann Khurrana Kriti Sanon Rajkummar Rao"
+ },
+ "7147540": {
+  "title": "Sui Dhaaga: Made in India (2018)",
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "score": 6.8,
+  "kind": "bollywood",
+  "slug": "",
+  "providers": [],
+  "tags": "Sharat Katariya Varun Dhawan Anushka Sharma Raghubir Yadav"
+ },
+ "7784604": {
+  "title": "Hereditary (2018)",
+  "genres": [
+   "Drama",
+   "Horror",
+   "Mystery"
+  ],
+  "score": 7.3,
+  "kind": "hollywood",
+  "slug": "hereditary",
+  "providers": [
+   "Amazon Prime Video"
+  ],
+  "tags": "Ari Aster Toni Collette Milly Shapiro Gabriel Byrne"
+ },
+ "8108198": {
+  "title": "Andhadhun (2018)",
+  "genres": [
+   "Comedy",
+   "Crime",
+   "Mystery"
+  ],
+  "score": 8.2,
+  "kind": "bollywood",
+  "slug": "andhadhun",
+  "providers": [
+   "JioHotstar",
+   "Amazon Prime Video"
+  ],
+  "tags": "Sriram Raghavan Ayushmann Khurrana Tabu Radhika Apte"
+ },
+ "8108202": {
+  "title": "Stree (2018)",
+  "genres": [
+   "Comedy",
+   "Horror"
+  ],
+  "score": 7.5,
+  "kind": "bollywood",
+  "slug": "stree",
+  "providers": [
+   "JioHotstar",
+   "Amazon Prime Video"
+  ],
+  "tags": "Amar Kaushik Rajkummar Rao Shraddha Kapoor Pankaj Tripathi"
+ },
+ "8239946": {
+  "title": "Tumbbad (2018)",
+  "genres": [
+   "Drama",
+   "Fantasy",
+   "Horror"
+  ],
+  "score": 8.2,
+  "kind": "bollywood",
+  "slug": "tumbbad",
+  "providers": [
+   "Amazon Prime Video"
+  ],
+  "tags": "Rahi Anil Barve Anand Gandhi Adesh Prasad Sohum Shah Jyoti Malshe Dhundiraj Prabhakar Jogalekar"
+ },
+ "8946378": {
+  "title": "Knives Out (2019)",
+  "genres": [
+   "Comedy",
+   "Crime",
+   "Drama"
+  ],
+  "score": 7.9,
+  "kind": "hollywood",
+  "slug": "knives-out",
+  "providers": [
+   "Amazon Prime Video",
+   "Lionsgate Play"
+  ],
+  "tags": "Rian Johnson Daniel Craig Chris Evans Ana de Armas"
+ },
+ "9052870": {
+  "title": "Chhichhore (2019)",
+  "genres": [
+   "Comedy",
+   "Drama",
+   "Romance"
+  ],
+  "score": 8.3,
+  "kind": "bollywood",
+  "slug": "chhichhore",
+  "providers": [
+   "JioHotstar"
+  ],
+  "tags": "Nitesh Tiwari Sushant Singh Rajput Shraddha Kapoor Varun Sharma"
+ }
+}

@@ -12,3 +12,4 @@ results/
 *.joblib
 
 data/local/
+web/art/

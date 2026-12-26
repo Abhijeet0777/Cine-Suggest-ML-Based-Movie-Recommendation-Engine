@@ -1,3 +1,6 @@
+## India edition · December 2026
+Run bash Run-CineSuggest.command and open http://127.0.0.1:8601. The default web discovery screen now uses two curated collections, Bollywood and Hollywood above 7.0 IMDb. Scores are snapshots via Cinemeta. The ZIP contains local MetaHub poster thumbnails. GitHub installs cache them on first request. Where to watch shows saved JustWatch India listings where available and links for current checks. Service searches are not confirmations. Each collection has separate ratings, watchlists and content recommendations. Model lab shows the historical MovieLens reference. The older MovieLens instructions below apply to the separate original workflow.
+
 # CineSuggest — Personalized Film Discovery
 
 CineSuggest is a working local movie recommendation product for a final-year computer science project. It addresses choice overload: users discover films from a real movie catalog, save a watchlist, rate watched movies, and get explainable recommendations based on both movie content and audience behavior.
