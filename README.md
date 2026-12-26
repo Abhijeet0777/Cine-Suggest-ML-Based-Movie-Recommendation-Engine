@@ -8,9 +8,9 @@ Use Python 3.11 or 3.12. From the directory containing app.py:
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python -m streamlit run app.py
+python web_server.py
 ```
-Open localhost:8501. Choose **MovieLens · full catalog**, review and accept [GroupLens's dataset terms](https://grouplens.org/datasets/movielens/latest/), and select **Download MovieLens**. This fetches the official latest-small ZIP directly from GroupLens and saves only expected CSVs locally. Alternatively, extract the official archive to data/ml-latest-small. No account, API key, or cloud service is required. Only the small offline test catalog is bundled; it uses synthetic ratings and is not the primary experience.
+Open localhost:8601. In the custom discovery interface, review and accept [GroupLens's dataset terms](https://grouplens.org/datasets/movielens/latest/), and select **Download MovieLens**. This fetches the official latest-small ZIP directly from GroupLens and saves only expected CSVs locally. Alternatively, extract the official archive to data/ml-latest-small. No account, API key, or cloud service is required. Only the small offline test catalog is bundled; it uses synthetic ratings and is not the primary experience.
 
 1. Search for films, choose a title, and save a 1–5 star rating or add it to the watchlist.
 2. Clear search to view personalized discoveries. Rate films 4 or 5 stars to train your taste profile.
@@ -63,3 +63,13 @@ python -m unittest discover -s tests -v
 
 ## Attribution and constraints
 MovieLens data are provided by GroupLens Research; see [dataset README and usage terms](https://files.grouplens.org/datasets/movielens/ml-latest-small-README.html). The full MovieLens dataset is downloaded from its provider, not redistributed here. Cite Harper and Konstan, *The MovieLens Datasets: History and Context*, ACM TiiS 5(4), 2015, DOI: 10.1145/2827872. MovieLens latest-small is recommended for development and education, not research results. No scraping of movie posters, proprietary APIs or fictitious ratings is used for the full catalog.
+
+## Custom product interface (recommended)
+Launch the responsive FastAPI web application instead of the legacy Streamlit interface:
+```bash
+python -m pip install -r requirements.txt
+python web_server.py
+```
+Open **http://127.0.0.1:8601**. The web client includes a cinematic discovery view, movie detail and rating dialog, persistent library, genre/search filters and ranking evaluation. Real MovieLens data are acquired via the first-run setup button. API schema is available at /docs. The local server binds only to loopback; it is not a multi-user hosted service. The older Streamlit entrypoint is retained for compatibility.
+
+Cinema hero photograph: [free image on Unsplash](https://unsplash.com/es/fotos/un-teatro-vacio-con-asientos-rojos-y-una-pantalla-de-proyeccion-kRyJPPsLgbU), used under the [Unsplash License](https://unsplash.com/license). Film cards are catalog artwork, not original movie posters.
