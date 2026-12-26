@@ -21,3 +21,14 @@ class WebTests(TestCase):
             self.assertEqual(client.post(path,json={"rating":9}).status_code,400)
             self.assertEqual(client.post(path,json={"saved":False},headers={"origin":"https://untrusted.example"}).status_code,403)
             self.assertEqual(client.get("/api/library.csv?source=demo").status_code,200)
+
+    def test_discovery(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(server,"DB",Path(tmp)/"library.sqlite3"), patch.object(server,"cache",{}):
+            c=TestClient(server.app)
+            for q,g in [('sci-fi movies','Sci-Fi'),('science fiction','Sci-Fi'),('horror movies','Horror')]:
+                for order,key in [('rating','mean_rating'),('count','rating_count')]:
+                    rows=c.get('/api/movies',params=dict(source='demo',q=q,order=order)).json()['movies']
+                    self.assertTrue(rows)
+                    self.assertTrue(all(g in r['genres'] and r['imdb'] for r in rows))
+                    values=[r[key] or 0 for r in rows]
+                    self.assertEqual(values,sorted(values,reverse=True))

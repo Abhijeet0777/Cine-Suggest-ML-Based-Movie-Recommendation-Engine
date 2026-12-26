@@ -73,3 +73,8 @@ python web_server.py
 Open **http://127.0.0.1:8601**. The web client includes a cinematic discovery view, movie detail and rating dialog, persistent library, genre/search filters and ranking evaluation. Real MovieLens data are acquired via the first-run setup button. API schema is available at /docs. The local server binds only to loopback; it is not a multi-user hosted service. The older Streamlit entrypoint is retained for compatibility.
 
 Cinema hero photograph: [free image on Unsplash](https://unsplash.com/es/fotos/un-teatro-vacio-con-asientos-rojos-y-una-pantalla-de-proyeccion-kRyJPPsLgbU), used under the [Unsplash License](https://unsplash.com/license). Film cards are catalog artwork, not original movie posters.
+
+### Film discovery update
+Search by title, sci-fi, science fiction, horror movies or thrillers. Results sort by mean stars then vote count, with unrated entries last. Select Most ratings first to prioritize volume. MovieLens highlights use historical data with a 20-vote minimum for highest rated and thriller picks. The default local catalog ends in 2018. Online search for missing titles is opt-in and opens IMDb outside the library.
+
+Cinemeta Top supplies the hourly cached discovery list. MetaHub serves posters by IMDb ID. These external services require connectivity and can be unavailable. Film details fall back to text. Weekly views count film detail opens in this browser, and weekly ratings count rating submissions here. These local events are stored in browser localStorage. They do not measure streaming plays or worldwide activity.
