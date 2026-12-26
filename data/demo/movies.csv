@@ -1,0 +1,49 @@
+movieId,title,genres
+1,Arrival (2016),Drama|Sci-Fi|Mystery
+2,Interstellar (2014),Adventure|Drama|Sci-Fi
+3,The Martian (2015),Adventure|Drama|Sci-Fi
+4,Contact (1997),Drama|Sci-Fi
+5,Ex Machina (2014),Drama|Sci-Fi|Thriller
+6,Blade Runner 2049 (2017),Sci-Fi|Drama|Mystery
+7,Inception (2010),Action|Sci-Fi|Thriller
+8,The Prestige (2006),Drama|Mystery|Thriller
+9,Memento (2000),Mystery|Thriller
+10,Shutter Island (2010),Drama|Mystery|Thriller
+11,Knives Out (2019),Comedy|Crime|Mystery
+12,The Grand Budapest Hotel (2014),Comedy|Drama
+13,The Social Network (2010),Drama
+14,Moneyball (2011),Drama
+15,The Imitation Game (2014),Drama|Thriller
+16,Parasite (2019),Comedy|Drama|Thriller
+17,Whiplash (2014),Drama|Musical
+18,La La Land (2016),Comedy|Drama|Musical|Romance
+19,Before Sunrise (1995),Drama|Romance
+20,Before Sunset (2004),Drama|Romance
+21,About Time (2013),Comedy|Drama|Fantasy|Romance
+22,Pride & Prejudice (2005),Drama|Romance
+23,The Lord of the Rings: The Fellowship of the Ring (2001),Adventure|Fantasy
+24,The Lord of the Rings: The Two Towers (2002),Adventure|Fantasy
+25,The Lord of the Rings: The Return of the King (2003),Adventure|Fantasy
+26,Harry Potter and the Prisoner of Azkaban (2004),Adventure|Fantasy
+27,Spirited Away (2001),Adventure|Animation|Fantasy
+28,Howl's Moving Castle (2004),Adventure|Animation|Fantasy
+29,My Neighbor Totoro (1988),Animation|Children's|Fantasy
+30,WALL-E (2008),Adventure|Animation|Children's|Sci-Fi
+31,Finding Nemo (2003),Adventure|Animation|Children's|Comedy
+32,Ratatouille (2007),Animation|Children's|Comedy
+33,Inside Out (2015),Animation|Children's|Comedy|Drama
+34,Spider-Man: Into the Spider-Verse (2018),Action|Adventure|Animation
+35,The Dark Knight (2008),Action|Crime|Drama
+36,Batman Begins (2005),Action|Crime|Drama
+37,Mad Max: Fury Road (2015),Action|Adventure|Sci-Fi
+38,Edge of Tomorrow (2014),Action|Sci-Fi
+39,Train to Busan (2016),Action|Horror|Thriller
+40,A Quiet Place (2018),Drama|Horror|Thriller
+41,Get Out (2017),Horror|Mystery|Thriller
+42,The Truman Show (1998),Comedy|Drama|Sci-Fi
+43,Her (2013),Drama|Romance|Sci-Fi
+44,Up (2009),Adventure|Animation|Children's|Comedy
+45,The Shawshank Redemption (1994),Crime|Drama
+46,The Pursuit of Happyness (2006),Drama
+47,The Intouchables (2011),Comedy|Drama
+48,The Secret Life of Walter Mitty (2013),Adventure|Comedy|Drama
