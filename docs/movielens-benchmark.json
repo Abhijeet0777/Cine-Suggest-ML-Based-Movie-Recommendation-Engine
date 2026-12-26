@@ -1,0 +1,53 @@
+{
+  "cutoff_timestamp": 1458635171,
+  "train_ratings": 80669,
+  "test_ratings": 20167,
+  "evaluated_users": 28,
+  "eligible_positive_targets": 965,
+  "k": 10,
+  "method": "Global chronological cutoff; all later unseen positive ratings per returning user; genres only; no diversification",
+  "metrics": {
+    "popularity": {
+      "hit_rate": 0.32142857142857145,
+      "precision": 0.08571428571428573,
+      "recall": 0.038444482735649585,
+      "mrr": 0.17627551020408164,
+      "ndcg": 0.09768379769859363,
+      "coverage": 0.007185382878259084
+    },
+    "content": {
+      "hit_rate": 0.17857142857142858,
+      "precision": 0.017857142857142856,
+      "recall": 0.007768327564420522,
+      "mrr": 0.0734126984126984,
+      "ndcg": 0.02164321705343373,
+      "coverage": 0.01703962225415726
+    },
+    "collaborative": {
+      "hit_rate": 0.42857142857142855,
+      "precision": 0.08571428571428572,
+      "recall": 0.040256737940761934,
+      "mrr": 0.13534580498866214,
+      "ndcg": 0.08187292580485331,
+      "coverage": 0.011393964278382263
+    },
+    "hybrid": {
+      "hit_rate": 0.42857142857142855,
+      "precision": 0.08214285714285716,
+      "recall": 0.03478402020511316,
+      "mrr": 0.2223639455782313,
+      "ndcg": 0.09178931230421354,
+      "coverage": 0.01570519400533771
+    }
+  },
+  "dataset_sha256": {
+    "movies.csv": "5a5f32dd9bb3797b8e728a1b98958789d2b13f294a69fdfbc5727f8a9611aa07",
+    "ratings.csv": "aa289ca83157595d0df6aea1be6a4ded676ddc4385472e8313a8ed9805352646"
+  },
+  "software_versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0"
+  }
+}

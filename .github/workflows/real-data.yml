@@ -1,0 +1,29 @@
+name: MovieLens real-data evaluation
+on:
+  workflow_dispatch:
+    inputs:
+      accepted_dataset_terms:
+        description: I accept the GroupLens dataset terms for this educational experiment
+        type: boolean
+        required: true
+        default: false
+permissions:
+  contents: read
+jobs:
+  evaluate:
+    if: inputs.accepted_dataset_terms
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python -c "from cine_suggest.dataset import download; download('data/ml-latest-small')"
+      - run: python -m cine_suggest.benchmark --data data/ml-latest-small --output results/benchmark.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: movielens-evaluation
+          path: results/benchmark.json

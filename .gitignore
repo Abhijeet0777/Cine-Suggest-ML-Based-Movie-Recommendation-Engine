@@ -10,3 +10,5 @@ data/raw/
 results/
 *.pkl
 *.joblib
+
+data/local/

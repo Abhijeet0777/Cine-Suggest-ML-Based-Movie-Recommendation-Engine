@@ -18,3 +18,4 @@ jobs:
       - run: python -m compileall -q cine_suggest app.py
       - run: python -m cine_suggest --favorite 1 --k 5
       - run: python -m cine_suggest.evaluate --movies data/demo/movies.csv --ratings data/demo/ratings.csv --k 5
+      - run: python -m cine_suggest.benchmark --data data/demo --k 5
