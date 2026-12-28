@@ -18,7 +18,7 @@ from cine_suggest.evaluate import load_ratings
 from cine_suggest.hybrid import HybridRecommender, temporal_benchmark
 from cine_suggest.dataset import ready, download
 from cine_suggest.library import MovieLibrary
-from cine_suggest.discovery import search, current
+from cine_suggest.discovery import search, current, genre_intent
 
 ROOT=Path(__file__).resolve().parent
 WEB=ROOT/"web"
@@ -37,6 +37,82 @@ async def protect_local(request:Request,call_next):
 
 FILMS=json.loads((ROOT/"data/films.json").read_text())
 SECTIONS=("bollywood","hollywood")
+
+import sqlite3
+import time
+from functools import lru_cache
+from urllib.parse import quote
+from urllib.request import urlopen
+from contextlib import closing
+
+def online_db():
+    DB.parent.mkdir(parents=True,exist_ok=True)
+    db=sqlite3.connect(DB)
+    db.execute("CREATE TABLE IF NOT EXISTS online_films (id TEXT PRIMARY KEY, payload TEXT)")
+    return db
+
+def lookup(mid):
+    if mid in FILMS: return FILMS[mid]
+    with closing(online_db()) as db:
+        row=db.execute("SELECT payload FROM online_films WHERE id=?", (mid,)).fetchone()
+    if not row: raise HTTPException(404,"Unknown movie")
+    return json.loads(row[0])
+
+@lru_cache(maxsize=128)
+def _cached_feed(path, hour):
+    with urlopen("https://v3-cinemeta.strem.io/"+path+".json",timeout=10) as response:
+        return json.loads(response.read(3000000))
+
+def feed(path):
+    """Cache successful upstream responses for up to one hour."""
+    return _cached_feed(path, int(time.time() // 3600))
+
+def global_item(mid,records):
+    return {**lookup(mid),"movie_id":mid,"imdb":mid,"saved":False,"rating":None,**records.get(mid,{})}
+
+@app.get("/api/world")
+def world(source:str,q:str=Query(min_length=1,max_length=120)):
+    if source not in SECTIONS: raise HTTPException(400,"Invalid collection")
+    model,_,library,_=context(source)
+    records=library.records()
+    q=q.strip()
+    if not q or genre_intent(q,model.content.genres): return []
+    try:
+        hits=feed("catalog/movie/top/search="+quote(q,safe=""))["metas"]
+        if not isinstance(hits,list): raise ValueError("Invalid search response")
+    except Exception:
+        raise HTTPException(503,"Online search unavailable. Check your connection and retry.")
+    found={}
+    for hit in hits[:40]:
+        if not isinstance(hit,dict): continue
+        key=hit.get("id") or hit.get("imdb_id") or ""
+        name=hit.get("name")
+        if not isinstance(key,str) or not re.fullmatch(r"tt[0-9]{7,10}",key) or not isinstance(name,str) or not name.strip(): continue
+        mid=key[2:]
+        if mid in model.index: continue
+        year=str(hit.get("releaseInfo") or hit.get("year") or "")[:4]
+        found[mid]=dict(title=name+(f" ({year})" if year.isdigit() else ""),
+                        genres=[],providers=[],slug="",score=None,kind="world")
+    with closing(online_db()) as db, db:
+        db.executemany("INSERT OR IGNORE INTO online_films VALUES (?,?)",
+                       [(mid,json.dumps(m)) for mid,m in found.items() if mid not in FILMS])
+    return [global_item(mid,records) for mid in found]
+
+def enrich(mid,item):
+    if item["kind"]!="world" or item.get("loaded"): return item
+    try:
+        info=feed("meta/movie/tt"+mid)["meta"]
+        try: score=float(info.get("imdbRating") or 0)
+        except (TypeError,ValueError): score=0
+        genres=info.get("genres") or info.get("genre") or []
+        if not isinstance(genres,list): genres=[]
+        film={**lookup(mid),"score":score if 0<score<=10 else None,
+              "genres":[g for g in genres if isinstance(g,str)],"loaded":True}
+        with closing(online_db()) as db, db:
+            db.execute("UPDATE online_films SET payload=? WHERE id=?",(json.dumps(film),mid))
+        return {**item,**film}
+    except Exception:
+        return item
 
 def context(source):
     if source in SECTIONS:
@@ -67,6 +143,7 @@ def context(source):
         return cache[key]
 
 def details(model,records,links,mid):
+    if hasattr(model,"section") and mid not in model.index: return global_item(mid,records)
     if mid not in model.index: raise HTTPException(404,"Film not found")
     i=model.index[mid]; row=model.catalog.iloc[i]
     r=records.get(mid,{})
@@ -86,7 +163,8 @@ def status(source:str="real"):
     records=library.records()
     return {"ready":True,"real_ready":available,"best":max((FILMS[i]["score"] for i in model.ids if i in FILMS),default=0),"movies":len(model.ids),"viewers":model.user_count,
             "ratings":len(ratings),"saved":sum(r["saved"] for r in records.values()),
-            "personal_ratings":sum(r["rating"] is not None for r in records.values()),"genres":model.content.genres}
+            "personal_ratings":sum(r["rating"] is not None for r in records.values()),
+            "library_count":sum(r["saved"] or r["rating"] is not None for r in records.values()),"genres":model.content.genres}
 
 class Consent(BaseModel): accepted:bool
 @app.post("/api/setup")
@@ -109,7 +187,7 @@ def movies(source:str="real",q:str="",genre:str="",method:str="hybrid",order:str
             liked=[i for i,r in records.items() if i in model.index and (r["rating"] or 0)>=4]
             if liked:
                 ids=[m.movie_id for m in model.rank(liked,method="content",exclude=[i for i,r in records.items() if r["rating"]],k=100)]
-        return {"mode":"collection","total":len(ids),"movies":[details(model,records,links,i) for i in ids[offset:offset+limit]]}
+        return {"mode":"collection","query_type":"genre" if genre_intent(q,model.content.genres) else "title" if q.strip() else "browse","total":len(ids),"movies":[details(model,records,links,i) for i in ids[offset:offset+limit]]}
     if q.strip() or genre:
         ids=[m for m in search(model,q,genre,order) if model.counts[model.index[m]]>=minimum]
         return {"mode":"search","total":len(ids),"movies":[details(model,records,links,mid) for mid in ids[offset:offset+limit]]}
@@ -141,6 +219,11 @@ def live():
 def movie(mid:str,source:str="real"):
     model,ratings,library,links=context(source);records=library.records()
     item=details(model,records,links,mid)
+    if mid not in model.index:
+        item=enrich(mid,item)
+        genres=set(item["genres"])
+        matches=sorted(model.ids,key=lambda i:(len(genres.intersection(FILMS[i]["genres"])),FILMS[i]["score"]),reverse=True)
+        return {"movie":item,"related":[{**details(model,records,links,i),"reason":"Shared genre"} for i in matches if genres.intersection(FILMS[i]["genres"])][:6]}
     related=model.rank([mid],exclude=[m for m,r in records.items() if r["rating"] is not None],k=6)
     return {"movie":item,"related":[{**asdict(m),**details(model,records,links,m.movie_id)} for m in related]}
 
@@ -161,7 +244,7 @@ def preference(mid:str,body:Preference,source:str="real"):
 @app.get("/api/library")
 def library_items(source:str="real"):
     model,ratings,library,links=context(source);records=library.records()
-    return [details(model,records,links,mid) for mid,r in records.items() if mid in model.index and (r["saved"] or r["rating"] is not None)]
+    return [details(model,records,links,mid) for mid,r in records.items() if (source in SECTIONS or mid in model.index) and (r["saved"] or r["rating"] is not None)]
 
 @app.get("/api/reference")
 def reference(): return json.loads((ROOT/"docs"/"movielens-benchmark.json").read_text())
@@ -182,18 +265,20 @@ def export(source:str="real"):
 
 @app.get("/poster/{mid}")
 def poster(mid:str):
-    if mid not in FILMS: raise HTTPException(404)
+    if not re.fullmatch(r"[0-9]{7,10}",mid): raise HTTPException(404)
     path=WEB/"art"/(mid+".webp")
     if not path.exists():
         from urllib.request import urlopen
         try:
             with urlopen("https://images.metahub.space/poster/small/tt"+mid+"/img",timeout=12) as response:
                 data=response.read(1500000)
-            if not data.startswith((b"RIFF",bytes([255,216]))): raise ValueError()
+            if not (data.startswith(b"\xff\xd8") or (data.startswith(b"RIFF") and data[8:12]==b"WEBP")): raise ValueError("Unsupported poster format")
             path.parent.mkdir(exist_ok=True)
             path.write_bytes(data)
         except Exception: raise HTTPException(404)
-    return FileResponse(path)
+    with path.open("rb") as image: header=image.read(12)
+    media_type="image/jpeg" if header.startswith(b"\xff\xd8") else "image/webp"
+    return FileResponse(path,media_type=media_type,headers={"Cache-Control":"public, max-age=86400"})
 
 if __name__=="__main__":
     import uvicorn

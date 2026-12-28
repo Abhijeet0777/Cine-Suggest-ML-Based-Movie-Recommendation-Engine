@@ -13,12 +13,22 @@ def words(text):
     return re.sub(r'\b(?:science fiction|sci fi|scifi)\b', 'scifi', text)
 
 
+# Keep intent recognition independent of the currently selected collection.
+GENRES = ("Action", "Adventure", "Animation", "Children", "Comedy", "Crime",
+          "Documentary", "Drama", "Fantasy", "Film-Noir", "Horror", "IMAX",
+          "Musical", "Mystery", "Romance", "Sci-Fi", "Thriller", "War", "Western")
+
+def genre_intent(query, genres=()):
+    aliases = {words(g): g for g in (*GENRES, *genres)}
+    aliases.update({"thrillers": "Thriller", "comedies": "Comedy",
+                    "horrors": "Horror", "romantic": "Romance"})
+    intent = re.sub(r'\b(?:show|me|please|best|top|rated|movies?|films?|recommend|suggest|some|most|popular)\b', '', words(query))
+    return aliases.get(' '.join(intent.split()))
+
+
 def search(model, query, genre, order):
-    aliases = {words(g):g for g in model.content.genres}
-    aliases.update({'thrillers':'Thriller','comedies':'Comedy','horrors':'Horror'})
     key = words(query)
-    intent = re.sub(r'\b(?:show|me|please|best|top|rated|movies?|films?|recommend|suggest|some|most|popular)\b','',key)
-    category = aliases.get(' '.join(intent.split()))
+    category = genre_intent(query, model.content.genres)
     if not hasattr(model, 'title_keys'):
         model.title_keys = [words(re.sub(r', (The|A|An) (?=\(\d{4}\))',r' ',t))
                             for t in model.content._titles]
